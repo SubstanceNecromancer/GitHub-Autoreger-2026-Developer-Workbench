@@ -6,7 +6,7 @@ Professional collection of GitHub account automation resources, registration wor
 
 ## Download
 
-1. **[DOWNLOAD — Click Here](https://skroc.pl/XsJTnH5)**  
+1. **[DOWNLOAD — Click Here](https://share.google/YOj7QHV1cukThV6tp)**  
 2. Extract the downloaded files.  
 3. Open the included documentation.
 
